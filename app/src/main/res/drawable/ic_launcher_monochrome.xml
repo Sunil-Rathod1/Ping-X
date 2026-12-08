@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Monochrome themed icon silhouette with Lightning-X cutout -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M36,29 H72 A10,10 0 0,1 82,39 V58 A10,10 0 0,1 72,68 H48 L34,78.5 V67.7 A10,10 0 0,1 26,58 V39 A10,10 0 0,1 36,29 Z M38.5,65.5 L48.2,49 L40.5,38 L54.5,41.8 L69.5,32 L59.8,49 L67.5,60 L53.5,56.2 Z" />
+</vector>

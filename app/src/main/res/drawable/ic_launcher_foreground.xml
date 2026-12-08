@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft drop shadow under speech bubble inside adaptive safe zone -->
+    <path
+        android:fillColor="#36001E4D"
+        android:pathData="M37.4,31.4 H73.4 A10,10 0 0,1 83.4,41.4 V60.4 A10,10 0 0,1 73.4,70.4 H49.4 L35.4,80.9 V70.1 A10,10 0 0,1 27.4,60.4 V41.4 A10,10 0 0,1 37.4,31.4 Z" />
+
+    <!-- Pure white geometric speech bubble -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,29 H72 A10,10 0 0,1 82,39 V58 A10,10 0 0,1 72,68 H48 L34,78.5 V67.7 A10,10 0 0,1 26,58 V39 A10,10 0 0,1 36,29 Z" />
+
+    <!-- Outer electric cyan Lightning-X spark -->
+    <path android:pathData="M38.5,65.5 L48.2,49 L40.5,38 L54.5,41.8 L69.5,32 L59.8,49 L67.5,60 L53.5,56.2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="32"
+                android:endX="68"
+                android:endY="65"
+                android:type="linear">
+                <item
+                    android:color="#FF00F5D4"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF00D9FF"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp white hollow core inside the Lightning-X -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M43.8,59.8 L51,49 L45.2,41.8 L54.3,44.5 L64.2,37.8 L57,49 L62.8,56.2 L53.7,53.5 Z" />
+</vector>
