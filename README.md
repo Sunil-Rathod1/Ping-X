@@ -82,9 +82,11 @@ Verify the server is running: `GET http://localhost:3000/health`
 
 ## Android App Setup & Build
 
-1. Update the server host IP if needed in:
+1. The app points at the hosted Render backend (`https://nexchat-backend-i6ph.onrender.com`) in:
    - `core/network/src/main/java/com/pingx/nexchat/core/network/ApiModule.kt` (`BASE_URL`)
    - `core/network/src/main/java/com/pingx/nexchat/core/network/SocketManager.kt` (`IO.socket(...)`)
+
+   To run against a local backend instead, change both to your machine's LAN IP (e.g. `http://192.168.x.x:3000`) or `http://10.0.2.2:3000` for the emulator.
 2. Build and install the debug APK:
    ```powershell
    .\gradlew :app:assembleDebug

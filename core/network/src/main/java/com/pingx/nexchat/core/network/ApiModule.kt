@@ -15,8 +15,8 @@ import javax.inject.Singleton
 @InstallIn(SingletonComponent::class)
 object ApiModule {
 
-    // 192.168.0.120 allows both Physical Phone over local Wi-Fi and Emulator to access local server
-    private const val BASE_URL = "http://192.168.5.57:3000/api/"
+    // Hosted backend on Render (use your LAN IP / 10.0.2.2 for local development)
+    private const val BASE_URL = "https://nexchat-backend-i6ph.onrender.com/api/"
 
     @Provides
     @Singleton

@@ -59,8 +59,8 @@ class SocketManager @Inject constructor() {
                 timeout = 20000
             }
 
-            // Using local Wi-Fi host IP for real physical device and emulator support
-            socket = IO.socket("http://192.168.5.57:3000", options)
+            // Hosted backend on Render
+            socket = IO.socket("https://nexchat-backend-i6ph.onrender.com", options)
             attachListeners()
             socket?.connect()
         } catch (e: Exception) {
